@@ -21,29 +21,33 @@
 [2m│[0m [2m          [0m(Politecnico di Milano, visiting University College London).       [2m│[0m
 [2m│[0m [2mresearch  [0mEstimators for maximum drawdown and the Calmar ratio,              [2m│[0m
 [2m│[0m [2m          [0mmean-reversion thresholds, asset allocation, and                   [2m│[0m
-[2m│[0m [2m          [0minvestment strategies.                                             [2m│[0m
+[2m│[0m [2m          [0minvestment strategies.                                             [2m│[0m
 [2m│[0m [2mstatus    [0mOpen to research collaborations.                                   [2m│[0m
 [2m│[0m                                                                              [2m│[0m
 [2m├─[0m [1m[31mpapers[0m [2m─────────────────────────────────────────────────────────────────────┤[0m
 [2m│[0m [31m▪[0m Black Holes in a Swirling Universe                                         [2m│[0m
-[2m│[0m   ]8;;https://arxiv.org/abs/2205.13548\[36mPhysical Review D, arxiv.org/abs/2205.13548[0m]8;;\                                [2m│[0m
+[2m│[0m   ]8;id=https//arxiv.org/abs/2205.13548;https://arxiv.org/abs/2205.13548\[38;2;3;218;3mPhysical Review D, arxiv.org/abs/2205.13548[0m]8;;\                                [2m│[0m
 [2m│[0m [31m▪[0m Charged Black hole solutions in general relativity from inverse scattering [2m│[0m
-[2m│[0m   ]8;;https://inspirehep.net/record/2784392\[36minspirehep.net/record/2784392[0m]8;;\                                              [2m│[0m
+[2m│[0m   ]8;id=https//inspirehep.net/record/2784392;https://inspirehep.net/record/2784392\[38;2;3;218;3minspirehep.net/record/2784392[0m]8;;\                                              [2m│[0m
 [2m│[0m [31m▪[0m Entropy-Based Allocation & Macro Scenarios                                 [2m│[0m
-[2m│[0m   ]8;;https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5772862\[36mssrn.com/abstract=5772862[0m]8;;\                                                  [2m│[0m
+[2m│[0m   ]8;id=https//papers.ssrn.com/sol3/papers.cfm?abstract_id=5772862;https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5772862\[38;2;3;218;3mssrn.com/abstract=5772862[0m]8;;\                                                  [2m│[0m
+[2m│[0m [31m▪[0m The Action of the Axisymmetric and Stationary Symmetry Group of General    [2m│[0m
+[2m│[0m [31m [0m Relativity on a Static Black Hole                                          [2m│[0m
+[2m│[0m   ]8;id=https//inspirehep.net/literature/2040113;https://inspirehep.net/literature/2040113\[38;2;3;218;3mBachelor's thesis, inspirehep.net/literature/2040113[0m]8;;\                       [2m│[0m
 [2m│[0m                                                                              [2m│[0m
 [2m├─[0m [1m[31mblog[0m [2m───────────────────────────────────────────────────────────────────────┤[0m
 [2m│[0m [31m▪[0m How simple and practical ideas can still be of great use in the era of AI  [2m│[0m
-[2m│[0m   ]8;;https://riccardo-martelli.github.io/.github.io/Programming/nvimpp.html\[36m/Programming/nvimpp.html[0m]8;;\                                                   [2m│[0m
+[2m│[0m   ]8;id=https//riccardo-martelli.github.io/.github.io/Programming/nvimpp.html;https://riccardo-martelli.github.io/.github.io/Programming/nvimpp.html\[38;2;3;218;3mhttps://riccardo-martelli.github.io/.github.io/Programming/nvimpp.html[0m]8;;\     [2m│[0m
 [2m│[0m [31m▪[0m A seemingly impossible integral solved with the residue theorem            [2m│[0m
-[2m│[0m   ]8;;https://riccardo-martelli.github.io/.github.io/Math/integral24.html\[36m/Math/integral24.html[0m]8;;\                                                      [2m│[0m
+[2m│[0m   ]8;id=https//riccardo-martelli.github.io/.github.io/Math/integral24.html;https://riccardo-martelli.github.io/.github.io/Math/integral24.html\[38;2;3;218;3mhttps://riccardo-martelli.github.io/.github.io/Math/integral24.html[0m]8;;\        [2m│[0m
 [2m│[0m [31m▪[0m On learning by teaching and by doing                                       [2m│[0m
-[2m│[0m   ]8;;https://riccardo-martelli.github.io/.github.io/Philo/learning-by-teaching-and-doing.html\[36m/Philo/learning-by-teaching-and-doing.html[0m]8;;\                                 [2m│[0m
+[2m│[0m   ]8;id=https//riccardo-martelli.github.io/.github.io/Philo/learning-by-teaching-and-doing.html;https://riccardo-martelli.github.io/.github.io/Philo/learning-by-teaching-and-doing.html\[38;2;3;218;3mhttps://riccardo-martelli.github.io/.github.io/Philo/[0m]8;;\                      [2m│[0m
+[2m│[0m   ]8;id=https//riccardo-martelli.github.io/.github.io/Philo/learning-by-teaching-and-doing.html;https://riccardo-martelli.github.io/.github.io/Philo/learning-by-teaching-and-doing.html\[38;2;3;218;3mlearning-by-teaching-and-doing.html[0m]8;;\                                        [2m│[0m
 [2m│[0m                                                                              [2m│[0m
 [2m├─[0m [1m[31mlinks[0m [2m──────────────────────────────────────────────────────────────────────┤[0m
-[2m│[0m [2mweb       [0m]8;;https://riccardo-martelli.github.io/.github.io\[36mriccardo-martelli.github.io/.github.io[0m]8;;\                             [2m│[0m
-[2m│[0m [2mgithub    [0m]8;;https://github.com/Riccardo-Martelli\[36mgithub.com/Riccardo-Martelli[0m]8;;\                                       [2m│[0m
-[2m│[0m [2mlinkedin  [0m]8;;https://www.linkedin.com/in/riccardomartelli/\[36mlinkedin.com/in/riccardomartelli[0m]8;;\                                   [2m│[0m
-[2m│[0m [2memail     [0m]8;;mailto:riccardomartelli97@gmail.com\[36mriccardomartelli97@gmail.com[0m]8;;\                                       [2m│[0m
+[2m│[0m [2mweb       [0m]8;id=https//riccardo-martelli.github.io/.github.io;https://riccardo-martelli.github.io/.github.io\[38;2;3;218;3mriccardo-martelli.github.io/.github.io[0m]8;;\                             [2m│[0m
+[2m│[0m [2mgithub    [0m]8;id=https//github.com/Riccardo-Martelli;https://github.com/Riccardo-Martelli\[38;2;3;218;3mgithub.com/Riccardo-Martelli[0m]8;;\                                       [2m│[0m
+[2m│[0m [2mlinkedin  [0m]8;id=https//www.linkedin.com/in/riccardomartelli/;https://www.linkedin.com/in/riccardomartelli/\[38;2;3;218;3mlinkedin.com/in/riccardomartelli[0m]8;;\                                   [2m│[0m
+[2m│[0m [2memail     [0m]8;id=mailtoriccardomartelli97@gmail.com;mailto:riccardomartelli97@gmail.com\[38;2;3;218;3mriccardomartelli97@gmail.com[0m]8;;\                                       [2m│[0m
 [2m│[0m                                                                              [2m│[0m
 [2m╰──────────────────────────────────────────────────────────────────────────────╯[0m
