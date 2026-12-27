@@ -1,0 +1,1 @@
+printf '\033[1;38;5;208mRICCARDO MARTELLI\033[0m\nquant, physics, terminal toys\n\n\033[36mgithub\033[0m  github.com/Riccardo-Martelli\n' > index.txt
